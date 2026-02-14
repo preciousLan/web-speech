@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Installation
+//////////////////////////////////////////////////////////
 
-## Getting Started
+Clone the repository:
 
-First, run the development server:
+git clone https://github.com/your-username/web-speech-ai.git
+cd web-speech-ai
 
-```bash
+//////////////////////////////////////////////////////////
+Install dependencies:
+
+npm install
+
+Create a .env.local file and add your API key:
+
+GEMINI_API_KEY=your_gemini_api_key_here
+
+Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
+in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+///////////////////////////////////////////////////////////
+Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Click the microphone button to start speaking
 
-## Learn More
+Speak naturally, and your words will appear on screen
 
-To learn more about Next.js, take a look at the following resources:
+The AI responds in text and voice automatically
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Click Stop Speaking to immediately stop the AI response
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Folder Structure
+/app
+/actions.ts # Server-side AI integration
+/page.tsx # Main client-side page
 
-## Deploy on Vercel
+////////////////////////////////////////////////////////////////////////////
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Notes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+You must provide a valid Gemini API key to use the AI features
+
+The app uses browser capabilities; desktop browsers like Chrome and Edge work best
+
+Quota limits may apply depending on your API plan
+
+/////////////////////////////////////
+Future Improvements
+
+use Socket.io for
+-Real time Ai Responses
+-Interactive Conversational Flow
+
+Add multi-language support
+
+Implement conversation history
+
+Use multiple AI keys to avoid quota errors
+
+Deploy to Vercel/Netlify for a live demo
